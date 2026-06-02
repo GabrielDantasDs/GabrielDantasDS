@@ -41,22 +41,10 @@
 
 ### Featured project
 
-<a href="https://github.com/GabrielDantasDs/marine-components">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielDantasDs&repo=marine-components&theme=default&border_color=e0e0e0&title_color=1a1a1a&icon_color=4a90d9" />
-</a>
+**[marine-components](https://github.com/GabrielDantasDs/marine-components)** — A lightweight React 19 component library with 28 ready-to-use components. Clean design inspired by Material UI, styled with styled-components, fully typed in TypeScript.
 
----
-
-### GitHub stats
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielDantasDs&show_icons=true&hide_border=true&title_color=1a1a1a&icon_color=4a90d9&text_color=4a4a4a&bg_color=ffffff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielDantasDs&layout=compact&hide_border=true&title_color=1a1a1a&text_color=4a4a4a&bg_color=ffffff&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielDantasDs&hide_border=true&ring=4a90d9&fire=e05252&currStreakLabel=1a1a1a" />
-</p>
+[![npm](https://img.shields.io/npm/v/marine-components?style=flat-square&color=4a90d9)](https://www.npmjs.com/package/marine-components)
+[![license](https://img.shields.io/github/license/GabrielDantasDs/marine-components?style=flat-square)](https://github.com/GabrielDantasDs/marine-components)
 
 ---
 
