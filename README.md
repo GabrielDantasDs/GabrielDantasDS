@@ -47,7 +47,7 @@
 [![license](https://img.shields.io/github/license/GabrielDantasDs/marine-components?style=flat-square)](https://github.com/GabrielDantasDs/marine-components)
 
 
-**[Financeiro](https://github.com/GabrielDantasDs/marine-components)** — A simple system to management finances. Support to multi-busniness customers. Build with Next and NestJs.
+**[Financeiro](https://github.com/GabrielDantasDs/financeiro)** — A simple system to management finances. Support to multi-busniness customers. Build with Next and NestJs.
 
 [![npm](https://img.shields.io/npm/v/marine-components?style=flat-square&color=4a90d9)](https://www.npmjs.com/package/marine-components)
 [![license](https://img.shields.io/github/license/GabrielDantasDs/marine-components?style=flat-square)](https://github.com/GabrielDantasDs/marine-components)
