@@ -39,13 +39,18 @@
 
 ---
 
-### Featured project
+### Featured projects
 
 **[marine-components](https://github.com/GabrielDantasDs/marine-components)** — A lightweight React 19 component library with 28 ready-to-use components. Clean design inspired by Material UI, styled with styled-components, fully typed in TypeScript.
 
 [![npm](https://img.shields.io/npm/v/marine-components?style=flat-square&color=4a90d9)](https://www.npmjs.com/package/marine-components)
 [![license](https://img.shields.io/github/license/GabrielDantasDs/marine-components?style=flat-square)](https://github.com/GabrielDantasDs/marine-components)
 
+
+**[Financeiro](https://github.com/GabrielDantasDs/marine-components)** — A simple system to management finances. Support to multi-busniness customers. Build with Next and NestJs.
+
+[![npm](https://img.shields.io/npm/v/marine-components?style=flat-square&color=4a90d9)](https://www.npmjs.com/package/marine-components)
+[![license](https://img.shields.io/github/license/GabrielDantasDs/marine-components?style=flat-square)](https://github.com/GabrielDantasDs/marine-components)
 ---
 
 <p align="center">
